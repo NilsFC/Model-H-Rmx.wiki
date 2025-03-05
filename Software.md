@@ -41,7 +41,6 @@ Just select:
  2) Select DFU;
  3) Select the driver WinUSB;
  4) Install Driver;
- <br>
  >NOTE: Installation process sometimes requires more than 5 minutes.
 
 <br>
