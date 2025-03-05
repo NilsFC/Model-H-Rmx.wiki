@@ -15,10 +15,42 @@ Select:
 - Target -> Erase Chip ;
 - File -> Open -> “bootloader-modelh.bin” ;
 - Target -> Program & Verify ;
-
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ***
 
+# **Zadig drivers installation**
+>You just need to install them on the PC once.
+
+1)	Download ZADIG application; it's portable so you don't need to install it.<br>
+https://zadig.akeo.ie
+
+2)	Put the Model H controller in DFU mode (Programming) by eighter:
+    - Unconnect and reconnect the USB Cable while holding the ESC key pressed (if it's mounted inside a keyboard);
+    -	By pressing the Reset tactile button on the board, if it's reachable;
+
+3)	Run Zadig application. Following screen should appear:
+![alt text](pics/Zadig.png)
+ 
+Just select:
+ 1) Option -> List All Devices;
+ 2) Select DFU;
+ 3) Select the driver WinUSB;
+ 4) Install Driver;
+ <br>
+ >NOTE: Installation process sometimes requires more than 5 minutes.
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+***
 
 # **Firmware**
 ## Flash software preparation
@@ -48,3 +80,22 @@ dfu-util.exe -D ibm_modelh_iso_vial.bin
 ```
 
 ![Cmd prompt](https://github.com/NilsFC/Model-H-Rmx/blob/main/site/pics/dfu-util%20command%20prompt%20screenshot.png)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Possible FLASH errors
+### “No DFU capable USB device available”<br>
+Simply the controller Model H ha to be put in DFU mode (Programmazione) by eighter:
+  - Unconnect and reconnect the USB Cable while holding the ESC key pressed (if it's mounted inside a keyboard);
+  -	By pressing the Reset tactile button on the board, if it's reachable;
+
+
+<br>
+
+### “Cannot open DFU device NNNN:NNNN found on devnum N (LIBUSB_ERROR_NOT SUPPORTED)
+No driver that explains to the operative system how to interact with DFU device.<br>
+Proceed with ZADIG driver installation!
