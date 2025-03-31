@@ -6,4 +6,4 @@ Please explore various sections:<br>
 - [Electric: Schematics / PCB](https://github.com/NilsFC/Model-H-Rmx/tree/main/Electrical)
 - [Mechanic: Dimensions / 3D Step files](https://github.com/NilsFC/Model-H-Rmx/tree/main/Mechanical)
 - [Software: Bootloader and firmware flashing](https://github.com/NilsFC/Model-H-Rmx/wiki/Software)
-- [Pics](https://github.com/NilsFC/Model-H-Rmx/tree/main/pics)
+- [Pics](https://github.com/NilsFC/Model-H-Rmx/tree/main/Pics)
