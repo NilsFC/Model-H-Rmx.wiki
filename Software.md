@@ -1,12 +1,11 @@
 # **Bootloader**
 
 - Attach a ST-LINK v2 programmer to the Debug connector. Only the 3 wires shows in the pic are needed. ST-LINK pinout are indicated normally on the side of the programmer<br>
-  ![Programmer connection](https://github.com/NilsFC/Model-H-Rmx/blob/main/site/pics/ST-Link%20connection.png)
+  ![Programmer connection](<pics/ST-Link connection.png>)
 
 - Power supply the board with a USB cable;<br>
 
-  > NOTE: USB cable must be connected to the PC where the ST Link is attached to, NOT to a power supply! GND between Model H and ST-LINK must be common.<br>
-  > <br>
+  > NOTE: USB cable must be connected to the PC where the ST Link is attached to, NOT to a power supply! GND between Model H and ST-LINK must be common.<br> > <br>
 
 - Use the "STM32-ST LINK Utility" program<br>
 
