@@ -1,11 +1,7 @@
 # **Bootloader**
 
-- Attach a ST-LINK v2 programmer to the Debug connector. Only the 3 wires shows in the pic are needed. ST-LINK pinout are indicated normally on the side of the programmer<br>
-  ![Programmer connection](<pics/ST-Link connection.png>)
-
-- Power supply the board with a USB cable;<br>
-
-  > NOTE: USB cable must be connected to the PC where the ST Link is attached to, NOT to a power supply! GND between Model H and ST-LINK must be common.<br> > <br>
+- Attach a ST-LINK v2 programmer to the Debug connector. Only the 5 wires shows in the pic are needed. ST-LINK pinout are indicated normally on the side of the programmer<br>
+  ![Programmer connection](<pics/ST-Link connection 5 wires.jpg>)
 
 - Use the "STM32-ST LINK Utility" program<br>
 
